@@ -62,8 +62,8 @@ from organizer import PageStudio
 
 class App(StudioUI,tk.Tk):
     def __init__(self):
-        super().__init__(); self.title('PDFWorker | ZOQLOT Offline Studio'); self.geometry('1200x800'); self.minsize(940,620)
-        if (ROOT/'PDFWorker.ico').exists(): self.iconbitmap(str(ROOT/'PDFWorker.ico'))
+        super().__init__(); self.title('PDFWorker | Offline Studio'); self.geometry('1200x800'); self.minsize(940,620)
+        if (ROOT/'PDFWorker-Logo.ico').exists(): self.iconbitmap(str(ROOT/'PDFWorker-Logo.ico'))
         self.doc=None; self.path=None; self.index=0; self.zoom=1; self.photo=None; self.scale=1; self.mode=''; self.start=None
         self.find_query=''; self.find_position=None
         self.setup_ui(TOOLS)
@@ -238,7 +238,7 @@ class App(StudioUI,tk.Tk):
           'Extract pages':('Pages, e.g. 1,3-5','1'), 'Remove pages':('Pages to remove, e.g. 2,4','2'),
           'Organize pages':('Full page order, e.g. 3,1,2','1,2,3'), 'Rotate pages':('Rotation in degrees: 90, 180 or 270','90'),
           'Crop pages':('Crop margins in points: left,top,right,bottom','20,20,20,20'),
-          'Watermark':('Watermark text','ZOQLOT'), 'Page numbers':('Starting number','1'),
+          'Watermark':('Watermark text','PDFWorker'), 'Page numbers':('Starting number','1'),
           'Protect PDF':('New document password',''), 'Unlock PDF':('Current document password',''),
           'Repair PDF':('',''), 'Compress video':('Quality (18 high to 35 small)','26'),
           'Convert video':('Output format: mp4, webm, mkv','mp4'), 'Convert audio':('Output format: mp3, wav, aac','mp3'),

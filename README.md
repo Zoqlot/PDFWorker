@@ -1,10 +1,10 @@
-# PDFWorker · ZOQLOT Offline Studio
+# PDFWorker · Offline Studio
 
 A Windows desktop PDF viewer and local document and media toolkit.
 
 ## Start on Windows
 
-Download **PDFWorker-Windows-x64.zip** from the latest GitHub release, extract it, and double-click **Start PDFWorker.cmd** inside the PDFWorker folder. The portable build includes Python, the PDF libraries, English OCR data and FFmpeg. No Python installation is needed.
+Download **PDFWorker-Windows-x64.zip** from the latest GitHub release, extract it, and double-click **Start PDFWorker.cmd** inside the PDFWorker folder. The portable build includes Python, the PDF libraries, English OCR data and FFmpeg. No Python installation is needed. Run **Install Shortcuts.cmd** to add desktop and Start menu shortcuts with the included logo.
 
 From Command Prompt, download and start the latest release with
 

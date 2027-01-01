@@ -21,7 +21,7 @@ def main():
         shutil.copytree(base/name,runtime/name,ignore=shutil.ignore_patterns('site-packages','__pycache__','*.pyc','test','tests'))
     site=runtime/'Lib'/'site-packages'; site.mkdir()
     subprocess.run([sys.executable,'-m','pip','install','--no-compile','--target',str(site),'-r',str(ROOT/'requirements.txt')],check=True)
-    for name in ['app.py','studio_ui.py','split_tools.py','organizer.py','README.md','LICENSE','Start PDFWorker.cmd']:
+    for name in ['app.py','studio_ui.py','split_tools.py','organizer.py','README.md','LICENSE','Start PDFWorker.cmd','Install Shortcuts.cmd']:
         shutil.copy2(ROOT/name,out/name)
     make_brand(out)
     tess=out/'tessdata'; tess.mkdir()

@@ -80,7 +80,7 @@ class StudioUI:
             tk.Label(top,text='◈',bg=NAVY,fg='#63e9ce',font=('Segoe UI Symbol',25)).pack(side='left',padx=(20,10))
         brand=tk.Frame(top,bg=NAVY); brand.pack(side='left')
         tk.Label(brand,text='PDFWorker',font=('Segoe UI',20,'bold'),fg=WHITE,bg=NAVY).pack(anchor='w')
-        tk.Label(brand,text='ZOQLOT  /  OFFLINE STUDIO',font=('Segoe UI',8,'bold'),fg='#8fe8dc',bg=NAVY).pack(anchor='w')
+        tk.Label(brand,text='OFFLINE STUDIO',font=('Segoe UI',8,'bold'),fg='#8fe8dc',bg=NAVY).pack(anchor='w')
         ttk.Button(top,text='Open PDF  ↗',style='Accent.TButton',command=self.open_file).pack(side='right',padx=22)
         tk.Button(top,text='⌂  Studio home',bg=NAVY,fg='#dbe5ff',activebackground='#304365',activeforeground=WHITE,relief='flat',font=('Segoe UI',11,'bold'),command=self.show_home).pack(side='right',padx=8)
         stripe=tk.Frame(self,height=4,bg=BLUE); stripe.pack(fill='x')
